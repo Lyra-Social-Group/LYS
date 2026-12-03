@@ -51,5 +51,21 @@ export const creators: Creator[] = [
       { label: 'GitHub', url: 'https://github.com/StaticHex' },
       { label: 'Wattpad', url: 'https://www.wattpad.com/user/StaticHex' }
     ]
+  },
+  {
+    id: 'pjragegaming',
+    name: 'PjRageGaming',
+    tagline: 'Variety Streamer playing varieties of games.',
+    bio:
+      'Challenging myself to stream everyday starting between 8-9pm EST to see how far I could go. Date of Challenge: 09/13/2019.',
+    avatar: '/creators/pjragegaming.png',
+    hubUrl: 'https://www.twitch.tv/pjragegaming',
+    hubLabel: 'Twitch',
+    links: [
+      { label: 'Twitch', url: 'https://www.twitch.tv/pjragegaming' },
+      { label: 'YouTube', url: 'https://www.youtube.com/@pjragegaming' },
+      { label: 'X', url: 'https://x.com/PjRageGaming' },
+      { label: 'Discord', url: 'https://discord.gg/HhGFCx7' }
+    ]
   }
 ]
