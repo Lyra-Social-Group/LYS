@@ -1,5 +1,12 @@
 <template>
   <div class="min-h-screen flex flex-col justify-between overflow-x-clip text-gray-100 bg-[#0d0d12]">
+    <!-- Skip link: first thing keyboard and screen reader users reach -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-xl focus:bg-[#A033ED] focus:text-white focus:font-semibold focus:text-sm focus:shadow-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+    >
+      Skip to main content
+    </a>
     <!-- Header -->
     <header ref="headerEl" class="border-b border-[#A033ED]/40 bg-[#521369]/90 backdrop-blur-md sticky top-0 z-50 shadow-lg">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
@@ -18,14 +25,14 @@
             
             <!-- Maid Monday Dropdown -->
             <div class="relative group">
-              <button class="flex items-center gap-1 text-gray-200 hover:text-white transition-colors py-2 cursor-pointer">
+              <button type="button" aria-haspopup="true" class="flex items-center gap-1 text-gray-200 hover:text-white transition-colors py-2 cursor-pointer rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#521369]">
                 Maid Monday
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               
-              <div class="absolute left-0 mt-0 w-56 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2 z-50">
+              <div class="absolute left-0 mt-0 w-56 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 py-2 z-50">
                 <NuxtLink to="/maid-monday" class="block px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
                   Overview
                 </NuxtLink>
@@ -45,15 +52,15 @@
             
             <!-- Lyra's Cuck HQ Dropdown -->
             <div class="relative group">
-              <button class="flex items-center gap-1 text-gray-200 hover:text-white transition-colors py-2 cursor-pointer">
+              <button type="button" aria-haspopup="true" class="flex items-center gap-1 text-gray-200 hover:text-white transition-colors py-2 cursor-pointer rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#521369]">
                 Lyra Cuck HQ
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               
               <!-- Dropdown Menu -->
-              <div class="absolute left-0 mt-0 w-64 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2 z-50">
+              <div class="absolute left-0 mt-0 w-64 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 py-2 z-50">
                 <NuxtLink to="/lyrascuckhq" class="block px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
                   Home
                 </NuxtLink>
@@ -67,30 +74,30 @@
 
                 <!-- Pro Gaming Server Dropdown (Nested Submenu) -->
                 <div class="relative group/sub">
-                  <div class="flex items-center justify-between px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
+                  <div tabindex="0" aria-haspopup="true" class="flex items-center justify-between focus:outline-none focus-visible:bg-[#A033ED]/20 focus-visible:text-white px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
                     <span>Pro Gaming Server</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
                     </svg>
                   </div>
 
                   <!-- Submenu for Pro Gaming Server -->
-                  <div class="absolute left-full top-0 ml-1 w-56 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-200 py-2 z-50">
+                  <div class="absolute left-full top-0 ml-1 w-56 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible group-focus-within/sub:opacity-100 group-focus-within/sub:visible transition-all duration-200 py-2 z-50">
                     <NuxtLink to="/lyrascuckhq/hosting/beammp" class="block px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
                       Overview (BeamMP)
                     </NuxtLink>
 
                     <!-- Races Dropdown (Nested Further) -->
                     <div class="relative group/races">
-                      <div class="flex items-center justify-between px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
+                      <div tabindex="0" aria-haspopup="true" class="flex items-center justify-between focus:outline-none focus-visible:bg-[#A033ED]/20 focus-visible:text-white px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
                         <span>Races</span>
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
                         </svg>
                       </div>
 
                       <!-- Submenu for Races -->
-                      <div class="absolute left-full top-0 ml-1 w-48 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/races:opacity-100 group-hover/races:visible transition-all duration-200 py-2 z-50">
+                      <div class="absolute left-full top-0 ml-1 w-48 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/races:opacity-100 group-hover/races:visible group-focus-within/races:opacity-100 group-focus-within/races:visible transition-all duration-200 py-2 z-50">
                         <NuxtLink to="/lyrascuckhq/hosting/ProGamingServer/races/2026" class="block px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
                           2026
                         </NuxtLink>
@@ -102,7 +109,7 @@
               </div>
             </div>
 
-            <a href="https://legal.lyrasocialgroup.tech" target="_blank" class="text-gray-200 hover:text-white transition-colors">TOS</a>
+            <a href="https://legal.lyrasocialgroup.tech" target="_blank" rel="noopener noreferrer" class="text-gray-200 hover:text-white transition-colors">TOS<span class="sr-only"> (opens in a new tab)</span></a>
           </nav>
 
           <a
@@ -120,28 +127,29 @@
             <template v-if="user">
               <!-- Logged In Avatar Dropdown -->
               <div class="relative group">
-                <button class="flex items-center gap-2 py-1 px-2 rounded-xl hover:bg-[#A033ED]/20 transition-all cursor-pointer">
+                <button type="button" aria-haspopup="true" aria-label="Account menu" class="flex items-center gap-2 py-1 px-2 rounded-xl hover:bg-[#A033ED]/20 transition-all cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-white">
                   <!-- Conditional Image vs Letter Initial Avatar -->
                   <img 
                     v-if="userAvatar" 
                     :src="userAvatar" 
-                    alt="Profile Avatar" 
+                    alt="" 
                     class="w-10 h-10 rounded-full object-cover border-2 border-[#A033ED]" 
                   />
                   <div 
                     v-else 
                     class="w-10 h-10 rounded-full bg-[#A033ED]/30 border-2 border-[#A033ED] flex items-center justify-center text-white font-bold text-base"
+                    aria-hidden="true"
                   >
                     {{ userInitial }}
                   </div>
                   
-                  <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-300 transition-transform group-hover:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-gray-300 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
                   </svg>
                 </button>
 
                 <!-- Profile Dropdown Menu -->
-                <div class="absolute right-0 mt-0 w-48 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 py-2 z-50">
+                <div class="absolute right-0 mt-0 w-48 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 py-2 z-50">
                   <NuxtLink to="/accounts" class="block px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
                     Dashboard
                   </NuxtLink>
@@ -242,7 +250,7 @@
     </header>
 
     <!-- Main Page Content -->
-    <main class="flex-grow w-full">
+    <main id="main-content" tabindex="-1" class="flex-grow w-full focus:outline-none">
       <slot />
     </main>
 
@@ -271,10 +279,10 @@
             <span class="text-xs font-semibold uppercase tracking-wider text-purple-400">Connect With Us</span>
             <div class="flex flex-col space-y-2 text-sm">
               <a href="https://discord.gg/3dSeCq47nc" target="_blank" rel="noopener noreferrer" aria-label="Join the Lyra Social Group Discord community (opens in a new tab)" class="text-gray-300 hover:text-[#A033ED] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A033ED] rounded-sm">Discord</a>
-              <a href="https://www.youtube.com/@LyraSocialGroup" target="_blank" class="text-gray-300 hover:text-[#A033ED] transition-colors">YouTube</a>
-              <a href="https://www.instagram.com/lyrasocialgroup" target="_blank" class="text-gray-300 hover:text-[#A033ED] transition-colors">Instagram</a>
-              <a href="https://x.com/lyrasocialgroup" target="_blank" class="text-gray-300 hover:text-[#A033ED] transition-colors">X (Twitter)</a>
-              <a href="https://www.twitch.tv/lyrasocialgroup" target="_blank" class="text-gray-300 hover:text-[#A033ED] transition-colors">Twitch</a>
+              <a href="https://www.youtube.com/@LyraSocialGroup" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-[#A033ED] transition-colors">YouTube<span class="sr-only"> (opens in a new tab)</span></a>
+              <a href="https://www.instagram.com/lyrasocialgroup" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-[#A033ED] transition-colors">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
+              <a href="https://x.com/lyrasocialgroup" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-[#A033ED] transition-colors">X (Twitter)<span class="sr-only"> (opens in a new tab)</span></a>
+              <a href="https://www.twitch.tv/lyrasocialgroup" target="_blank" rel="noopener noreferrer" class="text-gray-300 hover:text-[#A033ED] transition-colors">Twitch<span class="sr-only"> (opens in a new tab)</span></a>
             </div>
           </div>
         </div>
@@ -284,11 +292,12 @@
           <div class="flex flex-wrap items-center gap-3">
             <!-- Back to Top Button -->
             <button 
+              type="button"
               @click="scrollToTop" 
               class="px-4 py-2 rounded-xl bg-[#13131a] border border-[#A033ED]/40 text-gray-300 hover:bg-[#A033ED]/20 hover:text-white transition-all font-semibold uppercase tracking-wider text-xs flex items-center gap-2 cursor-pointer"
             >
               <span>Back to Top</span>
-              <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
               </svg>
             </button>
@@ -297,9 +306,10 @@
             <a 
               href="https://legal.lyrasocialgroup.tech" 
               target="_blank" 
+              rel="noopener noreferrer"
               class="px-4 py-2 rounded-xl bg-[#A033ED]/10 border border-[#A033ED]/40 text-purple-300 hover:bg-[#A033ED] hover:text-white transition-all font-semibold uppercase tracking-wider text-xs"
             >
-              Terms of Service (TOS)
+              Terms of Service (TOS)<span class="sr-only"> (opens in a new tab)</span>
             </a>
           </div>
 
@@ -307,6 +317,7 @@
           <div class="overflow-hidden rounded-lg border border-[#A033ED]/20">
             <iframe 
               src="https://status.lyrasocialgroup.tech/badge" 
+              title="Lyra Social Group service status"
               width="250" 
               height="30" 
               frameborder="0" 
