@@ -26,10 +26,19 @@ const toggleFaq = (index) => {
         <p class="text-gray-300 text-lg leading-relaxed">
           Join Lyra Social Group, where global connections and immersive digital experiences come to life. Participate in virtual events, share your ideas, and be part of a vibrant online community. Experience the future of social interaction through technology.
         </p>
-        <div>
-          <a 
-            href="mailto:contactme@Lyrasocialgroup.tech" 
-            class="inline-block px-8 py-3 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold shadow-lg shadow-[#A033ED]/30 transition-all transform hover:-translate-y-0.5"
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="https://discord.gg/3dSeCq47nc"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Join the Lyra Social Group Discord community (opens in a new tab)"
+            class="inline-flex items-center justify-center px-8 py-3 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold shadow-lg shadow-[#A033ED]/30 transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
+          >
+            Join Our Discord
+          </a>
+          <a
+            href="mailto:contactme@Lyrasocialgroup.tech"
+            class="inline-flex items-center justify-center px-8 py-3 rounded-xl border border-[#A033ED]/60 hover:bg-[#A033ED]/10 text-white font-semibold transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
           >
             Contact Us
           </a>
@@ -101,7 +110,7 @@ const toggleFaq = (index) => {
           </div>
           <div v-show="openFaq === 1" class="space-y-3 pt-2" @click.stop>
             <p class="text-gray-300 text-sm">
-              You can join Lyra Social Group by signing up on our website and participating in our digital spaces such as Discord and VRChat. Join the Discord Today!!
+              You can join Lyra Social Group by signing up on our website and participating in our digital spaces such as Discord and VRChat. The easiest place to start is our Discord server.
             </p>
             <div>
               <a 
@@ -155,7 +164,12 @@ const toggleFaq = (index) => {
             <span class="text-[#A033ED] transform transition-transform" :class="{ 'rotate-180': openFaq === 4 }">▲</span>
           </div>
           <p v-show="openFaq === 4" class="text-gray-300 text-sm pt-2">
-            We are always open to collaborating with fellow creators, developers, and artists! You can reach out directly via our contact form or chat with us in our community Discord to pitch ideas or partnership opportunities.
+            We are always open to collaborating with fellow creators, developers, and artists! Email us at
+            <a href="mailto:contactme@Lyrasocialgroup.tech" class="text-[#A033ED] hover:text-purple-300 underline underline-offset-2" @click.stop>contactme@Lyrasocialgroup.tech</a>
+            or chat with us in our
+            <a href="https://discord.gg/3dSeCq47nc" target="_blank" rel="noopener noreferrer" class="text-[#A033ED] hover:text-purple-300 underline underline-offset-2" @click.stop>community Discord<span class="sr-only"> (opens in a new tab)</span></a>
+            to pitch ideas or partnership opportunities, and see who is already part of the program on our
+            <NuxtLink to="/creators" class="text-[#A033ED] hover:text-purple-300 underline underline-offset-2" @click.stop>Creators page</NuxtLink>.
           </p>
         </div>
 
