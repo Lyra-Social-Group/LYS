@@ -76,6 +76,16 @@
 <script setup>
 import { reactive } from 'vue'
 
+useSeoMeta({
+  title: 'Join the Team Roster | Lyra Social Group',
+  description: 'Add your profile to the Lyra Social Group team directory.',
+  ogTitle: 'Join the Team Roster | Lyra Social Group',
+  ogDescription: 'Add your profile to the Lyra Social Group team directory.',
+  twitterTitle: 'Join the Team Roster | Lyra Social Group',
+  twitterDescription: 'Add your profile to the Lyra Social Group team directory.',
+  robots: 'noindex, follow'
+})
+
 const form = reactive({
   name: '',
   role: '',

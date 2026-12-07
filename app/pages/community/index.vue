@@ -68,4 +68,12 @@
 
 <script setup>
 // Community logic and authentication hooks can go here
+useSeoMeta({
+  title: 'Community Hub | Lyra Social Group',
+  description: 'The Lyra Social Group Community Hub: the central station for community discussions, member updates, and digital hangouts.',
+  ogTitle: 'Community Hub | Lyra Social Group',
+  ogDescription: 'The Lyra Social Group Community Hub: the central station for community discussions, member updates, and digital hangouts.',
+  twitterTitle: 'Community Hub | Lyra Social Group',
+  twitterDescription: 'The Lyra Social Group Community Hub: the central station for community discussions, member updates, and digital hangouts.'
+})
 </script>

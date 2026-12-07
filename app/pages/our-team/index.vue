@@ -60,6 +60,15 @@
 </template>
 
 <script setup>
+useSeoMeta({
+  title: 'Meet the Team | Lyra Social Group',
+  description: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.',
+  ogTitle: 'Meet the Team | Lyra Social Group',
+  ogDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.',
+  twitterTitle: 'Meet the Team | Lyra Social Group',
+  twitterDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.'
+})
+
 // Fetch team members dynamically from your backend/API endpoint
 const { data: members, pending } = await useFetch('/api/team-members')
 </script>
