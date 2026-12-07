@@ -146,3 +146,14 @@
     </section>
   </div>
 </template>
+
+<script setup>
+useSeoMeta({
+  title: 'We Are Hiring | Lyra Social Group',
+  description: 'Lyra Social Group is hiring. Join our team of creators, builders, and innovators, including streamers, short-form content creators, and video editors, and help shape VRChat experiences, live streaming, and interactive events.',
+  ogTitle: 'We Are Hiring | Lyra Social Group',
+  ogDescription: 'Lyra Social Group is hiring. Join our team of creators, builders, and innovators, including streamers, short-form content creators, and video editors, and help shape VRChat experiences, live streaming, and interactive events.',
+  twitterTitle: 'We Are Hiring | Lyra Social Group',
+  twitterDescription: 'Lyra Social Group is hiring. Join our team of creators, builders, and innovators, including streamers, short-form content creators, and video editors, and help shape VRChat experiences, live streaming, and interactive events.'
+})
+</script>
