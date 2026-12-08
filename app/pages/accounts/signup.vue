@@ -23,9 +23,12 @@
       <!-- Email / Password Registration Form -->
       <form class="space-y-4" @submit.prevent="handleEmailRegister" id="register-form">
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Display Name</label>
+          <label for="signup-display-name" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Display Name</label>
           <input 
-            v-model="displayName" 
+            id="signup-display-name"
+            v-model="displayName"
+            name="displayName"
+            autocomplete="nickname"
             type="text" 
             required 
             placeholder="Lyra Foxwood"
@@ -34,9 +37,12 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Email Address</label>
+          <label for="signup-email" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Email Address</label>
           <input 
-            v-model="email" 
+            id="signup-email"
+            v-model="email"
+            name="email"
+            autocomplete="email"
             type="email" 
             required 
             placeholder="you@example.com"
@@ -45,9 +51,12 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Password</label>
+          <label for="signup-password" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Password</label>
           <input 
-            v-model="password" 
+            id="signup-password"
+            v-model="password"
+            name="password"
+            autocomplete="new-password"
             type="password" 
             required 
             placeholder="••••••••"

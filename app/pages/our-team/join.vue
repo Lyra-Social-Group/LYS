@@ -8,11 +8,14 @@
         </p>
       </div>
 
-      <form @.prevent="handleSubmit" class="space-y-4">
+      <form @submit.prevent="handleSubmit" class="space-y-4">
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Display Name</label>
+          <label for="join-name" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Display Name</label>
           <input 
-            v-model="form.name" 
+            id="join-name"
+            v-model="form.name"
+            name="name"
+            autocomplete="nickname"
             type="text" 
             required 
             placeholder="e.g. Lyra" 
@@ -21,9 +24,11 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Role / Title</label>
+          <label for="join-role" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Role / Title</label>
           <input 
-            v-model="form.role" 
+            id="join-role"
+            v-model="form.role"
+            name="role"
             type="text" 
             required 
             placeholder="e.g. Creator & Streamer" 
@@ -32,9 +37,11 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Bio / Description</label>
+          <label for="join-bio" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Bio / Description</label>
           <textarea 
-            v-model="form.bio" 
+            id="join-bio"
+            v-model="form.bio"
+            name="bio"
             rows="3" 
             required 
             placeholder="Tell everyone a bit about what you do..." 
@@ -43,9 +50,12 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Avatar Image URL</label>
+          <label for="join-avatar-url" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Avatar Image URL</label>
           <input 
-            v-model="form.avatarUrl" 
+            id="join-avatar-url"
+            v-model="form.avatarUrl"
+            name="avatarUrl"
+            autocomplete="photo"
             type="url" 
             placeholder="https://example.com/avatar.png" 
             class="w-full px-4 py-2.5 rounded-xl bg-[#0d0d12] border border-[#A033ED]/40 text-white focus:outline-none focus:border-[#A033ED] text-sm"
@@ -53,9 +63,12 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Social Link (Website, Twitch, X, etc.)</label>
+          <label for="join-social-url" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Social Link (Website, Twitch, X, etc.)</label>
           <input 
-            v-model="form.socialUrl" 
+            id="join-social-url"
+            v-model="form.socialUrl"
+            name="socialUrl"
+            autocomplete="url"
             type="url" 
             placeholder="https://twitch.tv/yourusername" 
             class="w-full px-4 py-2.5 rounded-xl bg-[#0d0d12] border border-[#A033ED]/40 text-white focus:outline-none focus:border-[#A033ED] text-sm"
