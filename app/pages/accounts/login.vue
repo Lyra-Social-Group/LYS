@@ -18,9 +18,12 @@
       <!-- Email / Password Form -->
       <form class="space-y-4" @submit.prevent="handleEmailLogin" id="login-form">
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Email Address</label>
+          <label for="login-email" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Email Address</label>
           <input 
-            v-model="email" 
+            id="login-email"
+            v-model="email"
+            name="email"
+            autocomplete="email"
             type="email" 
             required 
             placeholder="you@example.com"
@@ -29,9 +32,12 @@
         </div>
 
         <div>
-          <label class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Password</label>
+          <label for="login-password" class="block text-xs font-semibold uppercase tracking-wider text-purple-400 mb-1">Password</label>
           <input 
-            v-model="password" 
+            id="login-password"
+            v-model="password"
+            name="password"
+            autocomplete="current-password"
             type="password" 
             required 
             placeholder="••••••••"
