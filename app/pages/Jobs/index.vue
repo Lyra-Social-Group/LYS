@@ -8,6 +8,22 @@
       <p class="text-gray-300 text-base md:text-lg leading-relaxed">
         We are expanding our team and looking for passionate creators, builders, innovators, and active content creators to join our community! <strong class="text-white">Lyra Social Group</strong> thrives on creativity, digital connection, and cutting-edge virtual experiences. If you want to help shape the future of virtual spaces, social entertainment, and online media, we want you on our team!
       </p>
+      <div class="flex flex-col sm:flex-row gap-4 pt-2">
+        <a
+          href="https://forms.lyrafoxwood.app/lsc-hire"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center px-8 py-3 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold shadow-lg shadow-[#A033ED]/30 transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
+        >
+          Apply Now<span class="sr-only"> (opens in a new tab)</span>
+        </a>
+        <a
+          href="#roles"
+          class="inline-flex items-center justify-center px-8 py-3 rounded-xl border border-[#A033ED]/60 hover:bg-[#A033ED]/10 text-white font-semibold transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
+        >
+          See Open Roles
+        </a>
+      </div>
     </section>
 
     <!-- Who We Are -->
@@ -19,7 +35,7 @@
     </section>
 
     <!-- Roles We Are Filling -->
-    <section class="p-6 md:p-8 rounded-2xl bg-[#13131a] lsg-glow-border space-y-6">
+    <section id="roles" class="scroll-mt-24 p-6 md:p-8 rounded-2xl bg-[#13131a] lsg-glow-border space-y-6">
       <h2 class="text-2xl font-bold text-white">Roles We Are Filling</h2>
       <p class="text-gray-300 text-sm md:text-base leading-relaxed">
         Because our ecosystem is growing rapidly, we are accepting applications across all departments, with a special emphasis on expanding our public presence and content footprint:
@@ -121,26 +137,41 @@
     </section>
 
     <!-- How to Apply & Legal Warning -->
-    <section class="p-6 md:p-8 rounded-2xl bg-[#13131a] lsg-glow-border space-y-6">
+    <section id="apply" class="scroll-mt-24 p-6 md:p-8 rounded-2xl bg-[#13131a] lsg-glow-border space-y-6">
       <div class="space-y-4">
         <h2 class="text-2xl font-bold text-white">How to Apply</h2>
         <p class="text-gray-300 text-sm md:text-base leading-relaxed">
           Ready to build with us? Submit your application, portfolio, or links to active social channels, along with a brief introduction explaining how you'd like to contribute to the team.
         </p>
-        <div>
-          <p class="text-gray-300 text-sm md:text-base">
-            <strong class="text-white">Apply here:</strong> 
-            <a href="https://forms.lyrafoxwood.app/lsc-hire" target="_blank" class="text-[#A033ED] hover:underline ml-1">
-              https://forms.lyrafoxwood.app/lsc-hire
-            </a>
-          </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="https://forms.lyrafoxwood.app/lsc-hire"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center px-8 py-3 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold shadow-lg shadow-[#A033ED]/30 transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
+          >
+            Apply Now<span class="sr-only"> (opens in a new tab)</span>
+          </a>
+          <a
+            href="https://discord.gg/3dSeCq47nc"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Ask a question in the Lyra Social Group Discord community (opens in a new tab)"
+            class="inline-flex items-center justify-center px-8 py-3 rounded-xl border border-[#A033ED]/60 hover:bg-[#A033ED]/10 text-white font-semibold transition-all transform hover:-translate-y-0.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
+          >
+            Questions? Ask in Our Discord
+          </a>
         </div>
+        <p class="text-xs md:text-sm text-gray-400">
+          Prefer a direct link? The application form is at
+          <a href="https://forms.lyrafoxwood.app/lsc-hire" target="_blank" rel="noopener noreferrer" class="text-[#A033ED] hover:underline break-all">forms.lyrafoxwood.app/lsc-hire<span class="sr-only"> (opens in a new tab)</span></a>.
+        </p>
       </div>
 
       <div class="pt-4 border-t border-gray-800 space-y-2">
         <h3 class="text-sm font-bold uppercase tracking-wider text-gray-400">Legal warning:</h3>
         <p class="text-xs md:text-sm text-gray-400 leading-relaxed">
-          This is a non-profit; we do not pay our employees as they are volunteers. If you do sign up to be an employee, you agree to our TOS.
+          This is a non-profit; we do not pay our employees as they are volunteers. If you do sign up to be an employee, you agree to our <a href="https://legal.lyrasocialgroup.tech" target="_blank" rel="noopener noreferrer" class="text-[#A033ED] hover:underline">TOS<span class="sr-only"> (opens in a new tab)</span></a>.
         </p>
       </div>
     </section>
