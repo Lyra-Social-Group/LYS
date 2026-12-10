@@ -1,2 +1,6 @@
 User-agent: *
 Disallow: /accounts/
+Disallow: /donate/success
+Disallow: /donate/cancel
+
+Sitemap: https://lyrasocialgroup.tech/sitemap.xml
