@@ -5,6 +5,7 @@ const selectedAmount = ref<number | null>(25)
 const customAmount = ref('')
 const loading = ref(false)
 const error = ref('')
+const customAmountInput = ref<HTMLInputElement | null>(null)
 
 const amount = computed(() => {
   if (selectedAmount.value === null) {
@@ -89,7 +90,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <main class="min-h-screen px-6 py-16">
+  <div class="min-h-screen px-6 py-16">
     <div class="mx-auto max-w-5xl">
 
       <!-- Header -->
@@ -114,12 +115,14 @@ useSeoMeta({
         class="mx-auto max-w-2xl rounded-3xl border border-white/10 bg-white/5 p-6 shadow-2xl backdrop-blur sm:p-10"
       >
 
-        <h2 class="mb-6 text-2xl font-semibold">
+        <h2 id="donation-amount-heading" class="mb-6 text-2xl font-semibold">
           Choose an amount
         </h2>
 
         <!-- Preset amounts -->
         <div
+          role="group"
+          aria-labelledby="donation-amount-heading"
           class="grid grid-cols-2 gap-3 sm:grid-cols-5"
         >
 
@@ -127,7 +130,8 @@ useSeoMeta({
             v-for="preset in presetAmounts"
             :key="preset"
             type="button"
-            class="rounded-xl border px-4 py-4 text-lg font-semibold transition"
+            class="rounded-xl border px-4 py-4 text-lg font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-300 focus-visible:ring-offset-2 focus-visible:ring-offset-black"
+            :aria-pressed="selectedAmount === preset ? 'true' : 'false'"
             :class="
               selectedAmount === preset
                 ? 'border-purple-500 bg-purple-600 text-white'
@@ -145,29 +149,40 @@ useSeoMeta({
 
           <button
             type="button"
-            class="mb-3 text-sm font-medium text-purple-400 hover:text-purple-300"
-            @click="selectCustom"
+            class="mb-3 rounded-md text-sm font-medium text-purple-400 hover:text-purple-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-300"
+            :aria-pressed="selectedAmount === null ? 'true' : 'false'"
+            @click="selectCustom(); customAmountInput?.focus()"
           >
             Enter a custom amount
           </button>
 
+          <label for="custom-amount" class="sr-only">
+            Custom donation amount in US dollars
+          </label>
+
           <div class="relative">
 
             <span
+              aria-hidden="true"
               class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-gray-400"
             >
               $
             </span>
 
             <input
+              id="custom-amount"
+              ref="customAmountInput"
               v-model="customAmount"
+              name="custom-amount"
               type="number"
               min="1"
               max="10000"
               step="0.01"
               inputmode="decimal"
               placeholder="Custom amount"
-              class="w-full rounded-xl border border-white/10 bg-black/20 px-10 py-4 text-lg outline-none transition focus:border-purple-500"
+              :aria-invalid="error ? 'true' : 'false'"
+              :aria-describedby="error ? 'donation-error' : undefined"
+              class="w-full rounded-xl border border-white/10 bg-black/20 px-10 py-4 text-lg outline-none transition focus:border-purple-500 focus-visible:ring-2 focus-visible:ring-purple-300"
               :class="
                 selectedAmount === null
                   ? 'border-purple-500'
@@ -183,6 +198,8 @@ useSeoMeta({
         <!-- Error -->
         <div
           v-if="error"
+          id="donation-error"
+          role="alert"
           class="mt-5 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-300"
         >
           {{ error }}
@@ -192,7 +209,9 @@ useSeoMeta({
         <button
           type="button"
           :disabled="loading"
-          class="mt-8 w-full rounded-xl bg-purple-600 px-6 py-4 text-lg font-semibold text-white transition hover:bg-purple-500 disabled:cursor-not-allowed disabled:opacity-60"
+          :aria-busy="loading ? 'true' : 'false'"
+          aria-live="polite"
+          class="mt-8 w-full rounded-xl bg-purple-600 px-6 py-4 text-lg font-semibold text-white transition hover:bg-purple-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-300 focus-visible:ring-offset-2 focus-visible:ring-offset-black disabled:cursor-not-allowed disabled:opacity-60"
           @click="donate"
         >
 
@@ -219,7 +238,7 @@ useSeoMeta({
       >
 
         <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-          <div class="mb-3 text-2xl">🌐</div>
+          <div class="mb-3 text-2xl" aria-hidden="true">🌐</div>
 
           <h3 class="font-semibold">
             Community
@@ -231,7 +250,7 @@ useSeoMeta({
         </div>
 
         <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-          <div class="mb-3 text-2xl">🎮</div>
+          <div class="mb-3 text-2xl" aria-hidden="true">🎮</div>
 
           <h3 class="font-semibold">
             Events
@@ -243,7 +262,7 @@ useSeoMeta({
         </div>
 
         <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-          <div class="mb-3 text-2xl">🛠️</div>
+          <div class="mb-3 text-2xl" aria-hidden="true">🛠️</div>
 
           <h3 class="font-semibold">
             Projects
@@ -257,5 +276,5 @@ useSeoMeta({
       </section>
 
     </div>
-  </main>
+  </div>
 </template>
