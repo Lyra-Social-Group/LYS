@@ -8,7 +8,7 @@ useSeoMeta({
 </script>
 
 <template>
-  <main class="flex min-h-screen items-center justify-center px-6 py-16">
+  <div class="flex min-h-screen items-center justify-center px-6 py-16">
 
     <section
       class="w-full max-w-xl rounded-3xl border border-white/10 bg-white/5 p-10 text-center shadow-2xl"
@@ -38,5 +38,5 @@ useSeoMeta({
 
     </section>
 
-  </main>
+  </div>
 </template>
