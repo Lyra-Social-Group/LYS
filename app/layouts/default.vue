@@ -12,7 +12,10 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-3">
         <!-- Logo / Brand Name -->
         <NuxtLink to="/" class="flex items-center space-x-3 group min-w-0 min-h-[44px]">
-          <img src="/logo.png" alt="LSG Logo" class="w-9 h-9 flex-shrink-0 object-contain group-hover:scale-105 transition-transform" />
+          <picture class="block flex-shrink-0">
+            <source srcset="/logo-sm.webp" type="image/webp" />
+            <img src="/logo-sm.png" alt="LSG Logo" width="144" height="96" decoding="async" class="w-9 h-9 flex-shrink-0 object-contain group-hover:scale-105 transition-transform" />
+          </picture>
           <span class="font-bold tracking-wide text-lg sm:text-xl text-white truncate">Lyra Social Group</span>
         </NuxtLink>
 

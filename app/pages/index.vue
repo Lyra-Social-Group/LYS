@@ -15,7 +15,10 @@ const toggleFaq = (index) => {
       <!-- Left: Logo / Graphic Card -->
       <div class="p-8 rounded-2xl bg-[#13131a] lsg-glow-border flex flex-col items-center justify-center relative overflow-hidden">
         <div class="absolute inset-0 bg-gradient-to-tr from-[#A033ED]/20 to-transparent pointer-events-none"></div>
-        <img src="/logo.png" alt="Lyra Social Group Logo" class="w-full max-w-sm object-contain drop-shadow-[0_0_25px_rgba(160,51,237,0.4)]" />
+        <picture class="block w-full max-w-sm">
+          <source srcset="/logo-768.webp" type="image/webp" />
+          <img src="/logo.png" alt="Lyra Social Group Logo" width="1536" height="1024" fetchpriority="high" decoding="async" class="w-full h-auto max-w-sm object-contain drop-shadow-[0_0_25px_rgba(160,51,237,0.4)]" />
+        </picture>
       </div>
 
       <!-- Right: Value Proposition -->

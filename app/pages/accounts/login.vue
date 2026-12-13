@@ -4,7 +4,10 @@
       <!-- Header -->
       <div class="text-center space-y-2">
         <NuxtLink to="/" class="inline-block">
-          <img src="/logo.png" alt="LSG Logo" class="w-12 h-12 mx-auto object-contain hover:scale-105 transition-transform" />
+          <picture class="block">
+            <source srcset="/logo-sm.webp" type="image/webp" />
+            <img src="/logo-sm.png" alt="LSG Logo" width="144" height="96" decoding="async" class="w-12 h-12 mx-auto object-contain hover:scale-105 transition-transform" />
+          </picture>
         </NuxtLink>
         <h2 class="text-2xl font-bold tracking-tight text-white">Welcome Back</h2>
         <p class="text-sm text-gray-400">Sign in to your Lyra Social Group account</p>
