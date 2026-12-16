@@ -6,6 +6,48 @@ const openFaq = ref(null)
 const toggleFaq = (index) => {
   openFaq.value = openFaq.value === index ? null : index
 }
+
+// Structured data (schema.org) so search engines can show the organization's
+// name, logo and official social profiles. Links match the site footer.
+const siteUrl = 'https://lyrasocialgroup.tech'
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Organization',
+      '@id': siteUrl + '/#organization',
+      name: 'Lyra Social Group',
+      url: siteUrl + '/',
+      logo: siteUrl + '/logo.png',
+      email: 'contactme@Lyrasocialgroup.tech',
+      description: 'Join Lyra Social Group, where global connections and immersive digital experiences come to life. Participate in virtual events, share your ideas, and be part of a vibrant online community.',
+      sameAs: [
+        'https://discord.gg/3dSeCq47nc',
+        'https://www.youtube.com/@LyraSocialGroup',
+        'https://www.instagram.com/lyrasocialgroup',
+        'https://x.com/lyrasocialgroup',
+        'https://www.twitch.tv/lyrasocialgroup'
+      ]
+    },
+    {
+      '@type': 'WebSite',
+      '@id': siteUrl + '/#website',
+      name: 'Lyra Social Group',
+      url: siteUrl + '/',
+      publisher: { '@id': siteUrl + '/#organization' }
+    }
+  ]
+}
+
+useHead({
+  script: [
+    {
+      type: 'application/ld+json',
+      key: 'lsg-structured-data',
+      innerHTML: JSON.stringify(structuredData)
+    }
+  ]
+})
 </script>
 
 <template>
