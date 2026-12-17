@@ -9,24 +9,28 @@
         The passionate creators, developers, streamers, and community builders behind Lyra Social Group and Lyra's Cuck HQ.
       </p>
       <div class="pt-2">
-        <NuxtLink 
-          to="/our-team/join" 
-          class="inline-block px-6 py-2.5 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold text-sm transition-all shadow-lg shadow-[#A033ED]/20"
+        <NuxtLink
+          to="/our-team/join"
+          class="inline-flex items-center justify-center min-h-[44px] px-6 py-2.5 rounded-xl bg-[#A033ED] hover:bg-[#8e2cd4] text-white font-semibold text-sm transition-all shadow-lg shadow-[#A033ED]/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0d0d12]"
         >
-          Join the Roster ↗
+          Join the Roster
         </NuxtLink>
       </div>
     </section>
 
-    <!-- Loading State -->
-    <div v-if="pending" class="text-center text-gray-400 py-12">
-      Loading team members...
-    </div>
+    <!-- Team list -->
+    <section aria-labelledby="team-list-heading" :aria-busy="pending ? 'true' : 'false'">
+      <h2 id="team-list-heading" class="sr-only">Team members</h2>
 
-    <!-- Team Grid -->
-    <div v-else class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-      <div 
-        v-for="member in members" 
+      <!-- Loading State -->
+      <p v-if="pending" role="status" class="text-center text-gray-400 py-12">
+        Loading team members...
+      </p>
+
+      <!-- Team Grid -->
+      <ul v-else class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <li
+        v-for="member in members"
         :key="member.id"
         class="p-6 rounded-2xl bg-[#13131a] lsg-glow-border flex flex-col justify-between space-y-6 group hover:border-[#A033ED] transition-all"
       >
@@ -34,11 +38,19 @@
           <!-- Avatar & Badge -->
           <div class="flex items-center space-x-4">
             <div class="w-16 h-16 rounded-full bg-[#A033ED]/20 border border-[#A033ED]/40 flex items-center overflow-hidden flex-shrink-0">
-              <img :src="member.avatarUrl || '/logo.png'" :alt="member.name" class="w-full h-full object-cover group-hover:scale-110 transition-transform" />
+              <img
+                :src="member.avatarUrl || '/logo.png'"
+                alt=""
+                width="64"
+                height="64"
+                loading="lazy"
+                decoding="async"
+                class="w-full h-full object-cover motion-safe:group-hover:scale-110 motion-safe:transition-transform"
+              />
             </div>
             <div>
-              <h2 class="text-xl font-bold text-white">{{ member.name }}</h2>
-              <span class="text-xs font-semibold uppercase tracking-wider text-purple-400">{{ member.role }}</span>
+              <h3 class="text-xl font-bold text-white break-words">{{ member.name }}</h3>
+              <p class="text-xs font-semibold uppercase tracking-wider text-purple-400">{{ member.role }}</p>
             </div>
           </div>
           <!-- Bio -->
@@ -48,14 +60,22 @@
         </div>
 
         <!-- Social / Links -->
-        <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs text-gray-400">
+        <div class="pt-4 border-t border-gray-800 flex items-center justify-between gap-4 text-xs text-gray-400">
           <span>{{ member.tagline || 'Community Member' }}</span>
-          <a v-if="member.socialUrl" :href="member.socialUrl" target="_blank" class="text-[#A033ED] hover:underline font-semibold">
-            Connect ↗
+          <a
+            v-if="member.socialUrl"
+            :href="member.socialUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            :aria-label="`Connect with ${member.name} (opens in a new tab)`"
+            class="inline-flex items-center min-h-[44px] text-[#c77dff] hover:text-white hover:underline font-semibold rounded-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-[#A033ED]"
+          >
+            Connect <span aria-hidden="true">&nbsp;↗</span>
           </a>
         </div>
-      </div>
-    </div>
+      </li>
+      </ul>
+    </section>
   </div>
 </template>
 
