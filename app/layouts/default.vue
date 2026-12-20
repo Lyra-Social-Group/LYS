@@ -52,65 +52,6 @@
             >
               Donate
             </NuxtLink>
-            
-            <!-- Lyra's Cuck HQ Dropdown -->
-            <div class="relative group">
-              <button type="button" aria-haspopup="true" class="flex items-center gap-1 text-gray-200 hover:text-white transition-colors py-2 cursor-pointer rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#521369]">
-                Lyra Cuck HQ
-                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
-                </svg>
-              </button>
-              
-              <!-- Dropdown Menu -->
-              <div class="absolute left-0 mt-0 w-64 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 py-2 z-50">
-                <NuxtLink to="/lyrascuckhq" class="block px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
-                  Home
-                </NuxtLink>
-                
-                <div class="border-t border-[#A033ED]/20 my-1"></div>
-
-                
-                <NuxtLink to="/lyrascuckhq/hosting" class="block px-4 py-2.5 text-sm font-semibold text-purple-400 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
-                  Lyra's Cuck HQ Hosting Services
-                </NuxtLink>
-
-                <!-- Pro Gaming Server Dropdown (Nested Submenu) -->
-                <div class="relative group/sub">
-                  <div tabindex="0" aria-haspopup="true" class="flex items-center justify-between focus:outline-none focus-visible:bg-[#A033ED]/20 focus-visible:text-white px-4 py-2.5 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
-                    <span>Pro Gaming Server</span>
-                    <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                    </svg>
-                  </div>
-
-                  <!-- Submenu for Pro Gaming Server -->
-                  <div class="absolute left-full top-0 ml-1 w-56 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible group-focus-within/sub:opacity-100 group-focus-within/sub:visible transition-all duration-200 py-2 z-50">
-                    <NuxtLink to="/lyrascuckhq/hosting/beammp" class="block px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
-                      Overview (BeamMP)
-                    </NuxtLink>
-
-                    <!-- Races Dropdown (Nested Further) -->
-                    <div class="relative group/races">
-                      <div tabindex="0" aria-haspopup="true" class="flex items-center justify-between focus:outline-none focus-visible:bg-[#A033ED]/20 focus-visible:text-white px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors cursor-pointer">
-                        <span>Races</span>
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
-                        </svg>
-                      </div>
-
-                      <!-- Submenu for Races -->
-                      <div class="absolute left-full top-0 ml-1 w-48 rounded-xl bg-[#13131a] border border-[#A033ED]/40 shadow-xl opacity-0 invisible group-hover/races:opacity-100 group-hover/races:visible group-focus-within/races:opacity-100 group-focus-within/races:visible transition-all duration-200 py-2 z-50">
-                        <NuxtLink to="/lyrascuckhq/hosting/ProGamingServer/races/2026" class="block px-4 py-2 text-sm text-gray-200 hover:text-white hover:bg-[#A033ED]/20 transition-colors">
-                          2026
-                        </NuxtLink>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
 
             <a href="https://legal.lyrasocialgroup.tech" target="_blank" rel="noopener noreferrer" class="text-gray-200 hover:text-white transition-colors">TOS<span class="sr-only"> (opens in a new tab)</span></a>
           </nav>
@@ -215,14 +156,6 @@
           <li>
             <NuxtLink to="/maid-monday" class="mobile-link">Maid Monday</NuxtLink>
           </li>
-          <li>
-            <NuxtLink to="/lyrascuckhq" class="mobile-link">Lyra Cuck HQ</NuxtLink>
-            <ul class="ml-4 border-l border-[#A033ED]/30 pl-2 text-sm">
-              <li><NuxtLink to="/lyrascuckhq/hosting" class="mobile-link">Hosting Services</NuxtLink></li>
-              <li><NuxtLink to="/lyrascuckhq/hosting/beammp" class="mobile-link">Pro Gaming Server (BeamMP)</NuxtLink></li>
-              <li><NuxtLink to="/lyrascuckhq/hosting/ProGamingServer/races/2026" class="mobile-link">Races 2026</NuxtLink></li>
-            </ul>
-          </li>
           <li><a href="https://legal.lyrasocialgroup.tech" target="_blank" rel="noopener noreferrer" class="mobile-link">TOS<span class="sr-only"> (opens in a new tab)</span></a></li>
           <li>
             <a
@@ -273,7 +206,6 @@
               <NuxtLink to="/creators" class="text-gray-300 hover:text-[#A033ED] transition-colors">Creators</NuxtLink>
               <NuxtLink to="/jobs" class="text-gray-300 hover:text-[#A033ED] transition-colors">Jobs at Lyra Social Group</NuxtLink>
               <NuxtLink to="/maid-monday" class="text-gray-300 hover:text-[#A033ED] transition-colors">Maid Monday</NuxtLink>
-              <NuxtLink to="/lyrascuckhq" class="text-gray-300 hover:text-[#A033ED] transition-colors">Lyra's Cuck HQ</NuxtLink>
             </div>
           </div>
 
@@ -331,8 +263,7 @@
 
           <div class="space-y-1 text-left md:text-right pt-2">
             <p class="font-medium text-white">Lyra Social Group</p>
-            <p>© {{ new Date().getFullYear() }} Lyra Social Group and Lyra's Cuck HQ All rights reserved.</p>
-            <p>Lyra's Cuck HQ is a registered trademark of Lyra Social Group</p>
+            <p>© {{ new Date().getFullYear() }} Lyra Social Group. All rights reserved.</p>
           </div>
         </div>
 

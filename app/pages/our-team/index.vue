@@ -6,7 +6,7 @@
         Meet the <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#A033ED] to-purple-400">Team</span>
       </h1>
       <p class="text-gray-300 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-        The passionate creators, developers, streamers, and community builders behind Lyra Social Group and Lyra's Cuck HQ.
+        The passionate creators, developers, streamers, and community builders behind Lyra Social Group.
       </p>
       <div class="pt-2">
         <NuxtLink
@@ -82,11 +82,11 @@
 <script setup>
 useSeoMeta({
   title: 'Meet the Team | Lyra Social Group',
-  description: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.',
+  description: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group.',
   ogTitle: 'Meet the Team | Lyra Social Group',
-  ogDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.',
+  ogDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group.',
   twitterTitle: 'Meet the Team | Lyra Social Group',
-  twitterDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group and Lyra\'s Cuck HQ.'
+  twitterDescription: 'Meet the creators, developers, streamers, and community builders behind Lyra Social Group.'
 })
 
 // Fetch team members dynamically from your backend/API endpoint
